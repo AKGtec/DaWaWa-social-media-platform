@@ -1,0 +1,36 @@
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\bin\Debug\net8.0\appsettings.json
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\bin\Debug\net8.0\DaWaWa Backend.staticwebassets.endpoints.json
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\bin\Debug\net8.0\DaWaWa Backend.exe
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\bin\Debug\net8.0\DaWaWa Backend.deps.json
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\bin\Debug\net8.0\DaWaWa Backend.runtimeconfig.json
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\bin\Debug\net8.0\DaWaWa Backend.dll
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\bin\Debug\net8.0\DaWaWa Backend.pdb
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\DaWaWa Backend.csproj.AssemblyReference.cache
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\DaWaWa Backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\DaWaWa Backend.AssemblyInfoInputs.cache
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\DaWaWa Backend.AssemblyInfo.cs
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\DaWaWa Backend.csproj.CoreCompileInputs.cache
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\DaWaWa Backend.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\DaWaWa Backend.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\scopedcss\bundle\DaWaWa Backend.styles.css
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\DaWaWa B.3919FBAD.Up2Date
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\DaWaWa Backend.dll
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\refint\DaWaWa Backend.dll
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\DaWaWa Backend.pdb
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\DaWaWa Backend.genruntimeconfig.cache
+C:\Users\abdal\source\repos\DaWaWa Backend\DaWaWa Backend\obj\Debug\net8.0\ref\DaWaWa Backend.dll
